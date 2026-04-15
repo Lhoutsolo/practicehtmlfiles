@@ -1,0 +1,13 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  row-gap: 10px;
+  column-gap: 20px;
+}
+
+.c1,
+.c2,
+.c3,
+.c4 {
+  background-color: lightpink;
+}

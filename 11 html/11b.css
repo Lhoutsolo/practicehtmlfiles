@@ -1,0 +1,13 @@
+.grid {
+  display: grid;
+  grid-template-columns: 50px 1fr 75px;
+}
+
+.c1,
+.c3 {
+  background-color: lightblue;
+}
+
+.c2 {
+  background-color: lightpink;
+}

@@ -1,0 +1,24 @@
+body {
+  display: inline-block;
+}
+
+.white-rectangle {
+  width: 250px;
+  height: 100px;
+  border-style: solid;
+  border-width: 1px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.text {
+  margin-left: 8px;
+}
+.yes-button {
+  margin-left: 8px;
+  cursor: pointer;
+}
+.yes-button:hover {
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-left: 3px;
+  padding-right: 3px;
+}
