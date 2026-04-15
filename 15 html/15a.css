@@ -1,0 +1,17 @@
+body {
+  height: 3000px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.escape {
+  background-color: black;
+  color: white;
+  border-radius: 15px;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding-left: 9px;
+  padding-right: 9px;
+  padding-top: 2px;
+  padding-bottom: 4px;
+}

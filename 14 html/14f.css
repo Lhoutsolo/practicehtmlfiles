@@ -1,0 +1,53 @@
+body {
+  font-family: arial;
+  color: gray;
+  height: 3000px;
+}
+
+.sidebar1 {
+  width: 80px;
+  position: fixed;
+  background-color: rgb(16, 15, 15);
+  left: 0px;
+  top: 0px;
+  bottom: 0px;
+}
+
+.sidebar2 {
+  width: 200px;
+  position: fixed;
+  background-color:  rgb(33, 32, 32);;
+  left: 80px;
+  top: 0px;
+  bottom: 0px;
+}
+
+.profile {
+  margin-left: 10px;
+  margin-top: 20px;
+}
+
+.profile-picture {
+  width: 60px;
+  height: 60px;
+  border-radius: 30px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.info-container {
+  line-height: 35px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 20px;
+}
+
+.information {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info {
+  color: white;
+}

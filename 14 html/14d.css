@@ -1,0 +1,46 @@
+body {
+  height: 3000px;
+  font-family: arial;
+}
+
+.right-bar {
+  background-color: green;
+  color: white;
+  position: fixed;
+  right: 0px;
+  bottom: 0px;
+  top: 0px;
+  width: 100px;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.3);
+  top: 0px;
+  bottom: 0px;
+  right: 0px;
+  left: 0px;
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 300px;
+  background-color: white;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border-radius: 5px;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.modal {
+  margin-bottom: 12px;
+}

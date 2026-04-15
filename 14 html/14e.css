@@ -1,0 +1,64 @@
+body {
+  height: 3000px;
+}
+
+.header {
+  display: flex;
+  position: fixed;
+  justify-content: space-between;
+  align-items: center;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.left-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.picture-container {
+  margin-right: 8px;
+}
+
+.picture {
+  width: 30px;
+  height: 30px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.name {
+  font-family: arial;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.add-button {
+  font-size: 13px;
+  color: white;
+  font-weight: bold;
+  background-color: rgb(103, 103, 245);
+  border: none;
+  border-radius: 4px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.message-button {
+  font-size: 13px;
+  border: none;
+  font-weight: bold;
+  border-radius: 4px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+}

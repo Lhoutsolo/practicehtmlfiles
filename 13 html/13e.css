@@ -1,0 +1,63 @@
+div {
+  font-family: arial;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.container {
+  width: 400px;
+  height: 300px;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.25);
+  border-radius: 5px;
+  border: none;
+  padding-top: 15px;
+  padding-left: 20px;
+  padding-right: 10px;
+}
+
+.header {
+  font-size: 18px;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.email {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.user-profile {
+  margin-right: 10px;
+}
+
+.profile-picture {
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  object-fit: cover;
+}
+
+.sender-details {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.sender {
+  font-weight: bold;
+}
+
+.send-time {
+  color: gray;
+}
+
+.notification {
+  font-weight: bold;
+  margin-bottom: 3px;
+}
+
+.message {
+  color: gray;
+}
